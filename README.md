@@ -1,28 +1,26 @@
-<h1 align="center">Hi, I'm İsmet Güler 👋</h1>
+## Hi, I'm İsmet 👋
 
-<p align="center">
-  <b>Computer Engineering student · I build products that real people use</b>
-</p>
+I'm a 3rd-year Computer Engineering student at Erciyes University in Kayseri, Türkiye.
 
-<p align="center">
-  <a href="https://ismetguler.github.io"><img src="https://img.shields.io/badge/Portfolio-ismetguler.github.io-6f5bff?style=for-the-badge"></a>
-  <a href="https://play.google.com/store/apps/dev?id=6884504138616325793"><img src="https://img.shields.io/badge/Google%20Play-Developer-19d3da?style=for-the-badge&logo=googleplay&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/ismet-g%C3%BCler-0b7ba8351/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-</p>
+- 🔧 With a partner, I built an ERP system that an auto repair shop in Ankara uses every day.
+- 🗺️ I published a geography game on Google Play. It has passed 1,000 installs.
+- 🚀 I was on the software team of a TEKNOFEST rocket club, working with STM32 boards in C.
+- 📚 Right now I'm learning Java backend development (OOP, SQL, Spring Boot).
 
----
+### Projects
 
-### About me
-
-- 3rd-year **Computer Engineering** student at **Erciyes University**
-- I build products with **AI-assisted development**. My part is talking to the client, deciding what to build and how, testing, deploying and keeping it running.
-
-### What I have shipped
-
-| Project | What it is | Stack |
+| Project | What it is | Tech |
 |---|---|---|
-| **[Oto Servis ERP](https://github.com/ismetguler/oto-servis-erp)** | ERP for an auto repair shop, built in a two-person team · in daily use since Sep 2026 | Next.js · TypeScript · PostgreSQL · Prisma |
-| **Ticaret Camı** | B2B marketplace app delivered to a client · App Store & Google Play | Flutter · Firebase |
-| **[Şehir Ustası](https://github.com/ismetguler/SehirUstasi-Turkiye-Haritasi)** | Geography game for Turkey's 81 provinces · Google Play, 1,000+ installs | Kotlin · Firebase |
-| **[Notification API](https://github.com/ismetguler/Bilgi_Islem_Bildirim_API)** | Announcement and push notification service for a university research center | Node.js · PostgreSQL |
-| **[Rocket telemetry test](https://github.com/ismetguler/arfesa-haberlesme-test-case-study)** | STM32 communication test for a TEKNOFEST rocket team | C · STM32 |
+| [Oto Servis ERP](https://github.com/ismetguler/oto-servis-erp) | ERP for an auto repair shop, in daily use since Sep 2026 | Next.js, PostgreSQL, Prisma |
+| [Şehir Ustası](https://github.com/ismetguler/SehirUstasi-Turkiye-Haritasi) | Geography game about Türkiye's 81 provinces, on [Google Play](https://play.google.com/store/apps/details?id=com.ismetguler.sehirtahmin) | Kotlin, Firebase |
+| [Notification API](https://github.com/ismetguler/Bilgi_Islem_Bildirim_API) | Announcements and push notifications, made at the university's computer center (BAUM) | Node.js, PostgreSQL |
+| [STM32 exercises](https://github.com/ismetguler/stm32) | 18 small embedded exercises, from GPIO and UART to FreeRTOS | C, STM32 |
+| [Rocket telemetry test](https://github.com/ismetguler/arfesa-haberlesme-test-case-study) | SPI / I2C / UART communication test for the Arfesa rocket club | C, STM32 |
+
+### Languages
+
+C · Java · C# · Turkish (native) · English (B2)
+
+### Contact
+
+[ismetguler.github.io](https://ismetguler.github.io) · [LinkedIn](https://www.linkedin.com/in/ismet-g%C3%BCler-0b7ba8351/) · gulerrismet@gmail.com
