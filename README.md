@@ -2,7 +2,7 @@
 
 I'm a 3rd-year Computer Engineering student at Erciyes University in Kayseri, Türkiye.
 
-- 🔧 With a partner, I built an ERP system that an auto repair shop in Ankara uses every day.
+- 🔧 I built an ERP system that an auto repair shop in Ankara uses every day.
 - 🗺️ I published a geography game on Google Play. It has passed 1,000 installs.
 - 🚀 I was on the software team of a TEKNOFEST rocket team, working with STM32 boards in C.
 - 📚 Right now I'm learning Java backend development (OOP, SQL, Spring Boot).
