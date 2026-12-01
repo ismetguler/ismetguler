@@ -4,7 +4,7 @@ I'm a 3rd-year Computer Engineering student at Erciyes University in Kayseri, T�
 
 - 🔧 With a partner, I built an ERP system that an auto repair shop in Ankara uses every day.
 - 🗺️ I published a geography game on Google Play. It has passed 1,000 installs.
-- 🚀 I was on the software team of a TEKNOFEST rocket club, working with STM32 boards in C.
+- 🚀 I was on the software team of a TEKNOFEST rocket team, working with STM32 boards in C.
 - 📚 Right now I'm learning Java backend development (OOP, SQL, Spring Boot).
 
 ### Projects
@@ -13,13 +13,15 @@ I'm a 3rd-year Computer Engineering student at Erciyes University in Kayseri, T�
 |---|---|---|
 | [Oto Servis ERP](https://github.com/ismetguler/oto-servis-erp) | ERP for an auto repair shop, in daily use since Sep 2026 | Next.js, PostgreSQL, Prisma |
 | [Şehir Ustası](https://github.com/ismetguler/SehirUstasi-Turkiye-Haritasi) | Geography game about Türkiye's 81 provinces, on [Google Play](https://play.google.com/store/apps/details?id=com.ismetguler.sehirtahmin) | Kotlin, Firebase |
-| [Notification API](https://github.com/ismetguler/Bilgi_Islem_Bildirim_API) | Announcements and push notifications, made at the university's computer center (BAUM) | Node.js, PostgreSQL |
+| [Notification API](https://github.com/ismetguler/Bilgi_Islem_Bildirim_API) | Announcements and push notifications, made during my part-time work at the university's Computer Science Research and Application Center (BAUM) | Node.js, PostgreSQL |
 | [STM32 exercises](https://github.com/ismetguler/stm32) | 18 small embedded exercises, from GPIO and UART to FreeRTOS | C, STM32 |
-| [Rocket telemetry test](https://github.com/ismetguler/arfesa-haberlesme-test-case-study) | SPI / I2C / UART communication test for the Arfesa rocket club | C, STM32 |
+| [Rocket telemetry test](https://github.com/ismetguler/arfesa-haberlesme-test-case-study) | SPI / I2C / UART communication test for the Arfesa rocket team | C, STM32 |
 
-### Languages
+### Skills
 
-C · Java · C# · Turkish (native) · English (B2)
+**Programming languages:** C · Java · C#  
+**Embedded:** STM32, FreeRTOS, UART, SPI, I2C  
+**Spoken:** Turkish (native) · English (B2)
 
 ### Contact
 
