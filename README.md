@@ -1,6 +1,6 @@
 # İsmet Güler
 
-Erciyes Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Backend tarafında ilerliyorum. Aralık 2026'dan beri PROAX'ta yarı zamanlı yazılım geliştiriciyim.
+Erciyes Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Aralık 2026'dan beri PROAX'ta yarı zamanlı yazılım geliştiriciyim.
 
 ### Projeler
 
