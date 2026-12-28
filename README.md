@@ -2,8 +2,6 @@
 
 Erciyes Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Backend tarafında ilerliyorum. Aralık 2026'dan beri PROAX'ta yarı zamanlı yazılım geliştiriciyim.
 
-2027 yazı için staj arıyorum.
-
 ### Projeler
 
 - [Oto Servis ERP](https://github.com/ismetguler/oto-servis-erp): Bir oto servis için yaptığım web tabanlı ERP. Eylül 2026'dan beri her gün kullanılıyor. Next.js, TypeScript, PostgreSQL, Prisma.
